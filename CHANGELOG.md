@@ -1,6 +1,13 @@
 <!-- REMINDER: While updating changelog, also remember to update
 the version in notification_service/__init.py__ -->
 
+## [0.12.16](https://github.com/City-of-Helsinki/notification-service-api/compare/notification-service-api-v0.12.15...notification-service-api-v0.12.16) (2026-12-15)
+
+
+### Dependencies
+
+* Bump django from 5.2.17 to 5.2.20 ([1807ce2](https://github.com/City-of-Helsinki/notification-service-api/commit/1807ce2437b51d449ecf50691b1b3ccdb76b0cb1))
+
 ## [0.12.15](https://github.com/City-of-Helsinki/notification-service-api/compare/notification-service-api-v0.12.14...notification-service-api-v0.12.15) (2026-11-23)
 
 
