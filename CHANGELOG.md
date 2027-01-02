@@ -1,6 +1,13 @@
 <!-- REMINDER: While updating changelog, also remember to update
 the version in notification_service/__init.py__ -->
 
+## [0.12.17](https://github.com/City-of-Helsinki/notification-service-api/compare/notification-service-api-v0.12.16...notification-service-api-v0.12.17) (2027-01-02)
+
+
+### Dependencies
+
+* Bump sqlparse from 0.6.0 to 0.6.1 ([b78ca56](https://github.com/City-of-Helsinki/notification-service-api/commit/b78ca56aa55951f166dc0a297254528d733507be))
+
 ## [0.12.16](https://github.com/City-of-Helsinki/notification-service-api/compare/notification-service-api-v0.12.15...notification-service-api-v0.12.16) (2026-12-15)
 
 
